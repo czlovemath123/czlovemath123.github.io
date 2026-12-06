@@ -7,7 +7,28 @@ draft: false
 
 # Planetary & Moon Formation
 
-Direct imaging of actively accreting protoplanets (such as PDS 70 b and c) and upcoming Solar System missions (*Tianwen-4*, *Europa Clipper*, *JUICE*) demand first-principles models of how gas giants and their moons assemble. My research connects **non-ideal gas thermodynamics**, **2D/3D radiation hydrodynamics (RHD) and MHD**, and **dust coagulation** to multi-wavelength observables.
+<div class="not-prose grid grid-cols-1 sm:grid-cols-3 gap-3 my-6">
+  <div class="flex flex-col items-center">
+    <img src="./circumplanetary_disk.jpg" alt="PDS 70 c circumplanetary disk" class="h-56 w-full object-contain rounded-md bg-black" />
+    <p class="text-xs text-muted-foreground mt-1.5 text-center">
+      PDS 70 c (<a href="https://scixplorer.org/abs/2019ApJ...879L..25I" target="_blank" rel="noopener noreferrer" class="underline hover:text-foreground">Isella et al. 2019</a>)
+    </p>
+  </div>
+  <div class="flex flex-col items-center">
+    <img src="./wispit2b.jpg" alt="WISPIT 2 b gap-clearing protoplanet" class="h-56 w-full object-contain rounded-md bg-black" />
+    <p class="text-xs text-muted-foreground mt-1.5 text-center">
+      WISPIT 2 b (<a href="https://scixplorer.org/abs/2025ApJ...990L...8V" target="_blank" rel="noopener noreferrer" class="underline hover:text-foreground">van Capelleveen et al. 2025</a>)
+    </p>
+  </div>
+  <div class="flex flex-col items-center">
+    <img src="./elias224b_panel3.jpg" alt="Elias 2-24 b embedded protoplanet" class="h-56 w-full object-contain rounded-md bg-white p-1" />
+    <p class="text-xs text-muted-foreground mt-1.5 text-center">
+      Elias 2-24 b (<a href="https://scixplorer.org/abs/2026ApJ..1009L...3B" target="_blank" rel="noopener noreferrer" class="underline hover:text-foreground">Bernardi et al. 2026</a>)
+    </p>
+  </div>
+</div>
+
+Direct imaging of actively accreting protoplanets (such as PDS 70 b and c, WISPIT 2 b, and Elias 2-24 b) and upcoming Solar System missions (*Tianwen-4*, *Europa Clipper*, *JUICE*) demand first-principles models of how gas giants and their moons assemble. My research connects **non-ideal gas thermodynamics**, **2D/3D radiation hydrodynamics (RHD) and MHD**, and **dust coagulation** to multi-wavelength observables.
 
 ---
 
