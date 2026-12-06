@@ -15,13 +15,20 @@ Binary star interactions shape the demographics of compact binaries, Type Ia sup
 
 Common envelope evolution (CEE) is a pivotal yet poorly understood phase of binary evolution. Using the RHD code `Guangqi` with complete hydrogen and helium recombination physics, we demonstrated a **radiation-pressure driving mechanism**: near the recombination front (H<sup>+</sup> + e<sup>−</sup> → H), bound-free and free-free opacity lowers the local effective Eddington luminosity so that radiation force overcomes gravity and accelerates the envelope outward ([Chen & Ivanova 2024](https://arxiv.org/abs/2402.05686); [Chen 2026](https://arxiv.org/abs/2510.14173)).
 
-<div class="my-6">
-  <div class="flex flex-col md:flex-row items-center justify-center gap-4">
-    <img src="./ceeschematic.png" alt="CEE radiation-pressure driving schematic" class="h-64 md:h-72 w-auto max-w-full object-contain rounded-md bg-white p-2" />
-    <img src="./etazeta.png" alt="Ejection efficiency eta vs zeta" class="h-64 md:h-72 w-auto max-w-full object-contain rounded-md" />
+<div class="not-prose my-6">
+  <div class="flex flex-col md:flex-row items-center gap-3 w-full">
+    <div style="flex: 1.1129 1 0%; min-width: 0;">
+      <img src="./ceeschematic.png" alt="CEE radiation-pressure driving schematic" class="w-full h-auto block rounded-md" />
+    </div>
+    <div style="flex: 1.3636 1 0%; min-width: 0;">
+      <video src="./ejecta.mp4" controls autoplay loop muted playsinline class="w-full h-auto block rounded-md"></video>
+    </div>
+    <div style="flex: 1.3560 1 0%; min-width: 0;">
+      <img src="./etazeta.png" alt="Ejection efficiency eta vs zeta" class="w-full h-auto block rounded-md" />
+    </div>
   </div>
   <p class="text-sm text-muted-foreground mt-2 text-center">
-    <b>Left panel:</b> Schematic of the radiation-pressure-driven common envelope and LRN model (Chen & Ivanova 2024; Chen 2026). <b>Right panel:</b> Envelope ejection efficiency (<i>η</i>) vs. total-to-binding energy ratio (<i>ζ = E<sub>tot</sub> / |E<sub>bind</sub>|</i>) across mass-loss rates from 1D RHD simulations (Chen 2026).
+    <b>Left:</b> Schematic of the radiation-pressure-driven common envelope and LRN model (Chen & Ivanova 2024; Chen 2026). <b>Middle:</b> Ejecta evolution from a 1D RHD fit to AT 2025abao (Chen et al. 2026). <b>Right:</b> Envelope ejection efficiency (<i>η</i>) vs. total-to-binding energy ratio (<i>ζ = E<sub>tot</sub> / |E<sub>bind</sub>|</i>) across mass-loss rates from 1D RHD simulations (Chen 2026).
   </p>
 </div>
 
@@ -32,7 +39,7 @@ Common envelope evolution (CEE) is a pivotal yet poorly understood phase of bina
     <div>
       <img src="./abao2025whole.png" alt="Multi-wavelength light curve of AT 2025abao from quiescent to eruption" class="rounded-md w-full" />
       <p class="text-xs leading-snug text-muted-foreground mt-1">
-        Multi-wavelength light curve of AT 2025abao spanning 2004–2026 across its quiescent, seven-year precursor (plus several months in 2025 observed by WFST), pre-outburst dip, and eruption phases (<a href="https://arxiv.org/abs/2611.23470" target="_blank" rel="noopener noreferrer" class="underline hover:text-foreground">Karambelkar et al. 2026</a>).
+        <b>Multi-wavelength light curve of AT 2025abao</b> spanning 2004–2026 across its quiescent, seven-year precursor (plus several months in 2025 observed by WFST), pre-outburst dip, and eruption phases (<a href="https://arxiv.org/abs/2611.23470" target="_blank" rel="noopener noreferrer" class="underline hover:text-foreground">Karambelkar et al. 2026</a>).
       </p>
     </div>
     <div>
@@ -50,7 +57,7 @@ Common envelope evolution (CEE) is a pivotal yet poorly understood phase of bina
     <div>
       <img src="./enegetics.png" alt="Kippenhahn and energy budget" class="rounded-md w-full" />
       <p class="text-xs leading-snug text-muted-foreground mt-1">
-        <b>Left:</b> Energy budget changes between 180–200 days and the initial CEE state across six decomposed components. <b>Right:</b> Kippenhahn density diagram showing envelope expansion and ~1.1 <i>M</i><sub>☉</sub> mass loss (Chen et al. 2026).
+        <b>Left:</b> The energy differences between the average from day 180 to 200 and the CEE initial state across six decomposed components. <b>Right:</b> Kippenhahn density diagram showing envelope expansion and ~1.1 <i>M</i><sub>☉</sub> mass loss (Chen et al. 2026).
       </p>
     </div>
     <div>
@@ -66,9 +73,9 @@ Common envelope evolution (CEE) is a pivotal yet poorly understood phase of bina
       Applying our self-consistent framework to <b>AT 2025abao</b> in M31 (<a href="https://arxiv.org/abs/2610.05769" target="_blank" rel="noopener noreferrer">Chen et al. 2026</a>), we modeled the full evolutionary sequence from its seven-year infrared precursor to its luminous red nova (LRN) outburst and spectral energy distribution (SED):
     </p>
     <ul class="space-y-12 [&>li:not(:last-child)]:!mb-12">
-      <li><b>Observational Overview:</b> Multi-survey observations (<a href="https://arxiv.org/abs/2611.23470" target="_blank" rel="noopener noreferrer">Karambelkar et al. 2026</a>; <a href="https://arxiv.org/abs/2610.05769" target="_blank" rel="noopener noreferrer">Chen et al. 2026</a>) trace AT 2025abao in M31 from a quiescent ~7 <i>M</i><sub>☉</sub> early-AGB progenitor (<i>R</i> ≈ 350 <i>R</i><sub>☉</sub>, <i>L</i> ≈ 1.8 × 10<sup>4</sup> <i>L</i><sub>☉</sub>, <i>T</i><sub>eff</sub> ≈ 3650 K) with a dense wind (~10<sup>−5</sup> <i>M</i><sub>☉</sub> yr<sup>−1</sup>) and no variability before 2018. Between 2018 and 2025, it exhibited a seven-year optical and infrared brightening precursor (WNTR23bzdiq/WTP19aalzlk) powered by a companion spiraling inward. Just before eruption, the source underwent a ~180–200 day pre-outburst dimming, followed by a rapid ~5 mag <i>r</i>-band outburst reaching a ~90-day plateau (3–4 × 10<sup>39</sup> erg s<sup>−1</sup>) with ~900 km s<sup>−1</sup> Hα ejecta.</li>
+      <li><b>Observational Overview:</b> Multi-survey observations (<a href="https://arxiv.org/abs/2611.23470" target="_blank" rel="noopener noreferrer">Karambelkar et al. 2026</a>; <a href="https://arxiv.org/abs/2602.13678" target="_blank" rel="noopener noreferrer">Reguitti et al. 2026</a>) trace AT 2025abao in M31 from a quiescent ~7 <i>M</i><sub>☉</sub> early-AGB progenitor (<i>R</i> ≈ 350 <i>R</i><sub>☉</sub>, <i>L</i> ≈ 1.8 × 10<sup>4</sup> <i>L</i><sub>☉</sub>, <i>T</i><sub>eff</sub> ≈ 3650 K) with a dense wind (~10<sup>−5</sup> <i>M</i><sub>☉</sub> yr<sup>−1</sup>) and no variability before 2018. Between 2018 and 2025, it exhibited a seven-year optical and infrared brightening precursor (WNTR23bzdiq/WTP19aalzlk) powered by a companion spiraling inward. Just before eruption, the source underwent a ~180–200 day pre-outburst dimming, followed by a rapid ~5 mag <i>r</i>-band outburst reaching a ~90-day plateau (3–4 × 10<sup>39</sup> erg s<sup>−1</sup>) with ~900 km s<sup>−1</sup> Hα ejecta.</li>
       <li><b>Wind Precursor (2018–2025):</b> A ~1.4 <i>M</i><sub>☉</sub> main-sequence companion spiraled slowly inward through the dense wind of a ~6.9 <i>M</i><sub>☉</sub> AGB primary (from ~480 to 380 <i>R</i><sub>☉</sub>). Gravitational drag dissipated orbital energy in the optically thin wind, powering the gradual brightening from ~17,000 to ~50,000 <i>L</i><sub>☉</sub>.</li>
-      <li><b>CEE Spiral-In &amp; Pre-Outburst Dimming:</b> Once the companion plunged into the AGB envelope, rapid orbital decay in our <code>MESA</code> 1D CEE model lasted ~170 days before settling into an eccentric orbit from ~180 days onward (ongoing inspiral without merger). Decomposing the energy budget into six components shows that the released <b>orbital gravitational potential energy</b> and envelope internal energy are converted primarily into lifting the envelope (envelope gravitational potential energy <i>Φ</i><sub>env</sub>), kinetic energy, and envelope rotational energy via angular-momentum transfer. Because the levitated envelope consumes most of this converted energy, the excess energy radiated away during the ~200-day plunge-in is only ~1.5 × 10<sup>45</sup> erg—an average excess luminosity of only <b>~22,000 <i>L</i><sub>☉</sub></b>, lower than the peak wind-drag heating luminosity during the precursor. Combined with dust obscuration and reddening, this produces the observed <b>dimming prior to the outburst</b>.</li>
+      <li><b>CEE Spiral-In &amp; Pre-Outburst Dimming:</b> Once the companion plunged into the AGB envelope, rapid orbital decay in our <code>MESA</code> 1D CEE model lasted ~170 days before settling into an eccentric orbit from ~180 days onward (ongoing inspiral without merger). Decomposing the energy budget into six components shows that the released <b>orbital gravitational potential energy</b> and envelope internal energy are converted primarily into lifting the envelope (envelope gravitational potential energy <i>Φ</i><sub>env</sub>), kinetic energy, and envelope rotational energy via angular-momentum transfer. Because the levitated envelope consumes most of this converted energy, the excess energy radiated away during the ~200-day plunge-in is only ~1.5 × 10<sup>45</sup> erg—an average excess luminosity of only <b>~22,000 <i>L</i><sub>☉</sub></b> (totaling <b>~39,000 <i>L</i><sub>☉</sub></b>), lower than the peak wind-drag heating luminosity during the precursor. Combined with dust obscuration and reddening, this produces the observed <b>dimming prior to the outburst</b>.</li>
       <li><b>Outburst Onset &amp; Radiation-Driven Ejecta:</b> When the companion-induced shock broke out at the surface around ~240 days after the CEE begins, it launched 0.92–1.1 <i>M</i><sub>☉</sub> of ejecta (predicted independently by <code>Guangqi</code> and <code>MESA</code>; ~1.25 × 10<sup>47</sup> erg), driving a rapid ~5 mag <i>r</i>-band rise and ~90-day plateau at 3–4 × 10<sup>39</sup> erg s<sup>−1</sup>. Modeled with <code>Guangqi</code> and Bayesian optimization, radiation-pressure gradients accelerate sub-escape material until ~0.57 <i>M</i><sub>☉</sub> escapes.</li>
       <li><b>H<sup>−</sup> Reddening, H Scattering &amp; SED Evolution:</b> Post-processing with <code>RADMC-3D</code> shows that the deeply embedded hydrogen recombination front (<i>T</i> ≈ 6000 K) acts as the photon-emitting sphere. Outward photons are scattered by H and H<sub>2</sub> and absorbed by broad-band <b>H<sup>−</sup></b> (<i>λ</i> &lt; 1.6 μm) and molecular opacity, reprocessing radiation to longer wavelengths, reddening the emergent SED, and matching the observed <i>R</i><sub>bb</sub>, <i>T</i><sub>eff</sub>, and bolometric luminosity <i>L</i>.</li>
     </ul>
