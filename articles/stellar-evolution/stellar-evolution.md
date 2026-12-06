@@ -32,7 +32,7 @@ Common envelope evolution (CEE) is a pivotal yet poorly understood phase of bina
   </p>
 </div>
 
-### Case Study: M31 Luminous Red Nova AT 2025abao
+<h3 id="at2025abao" class="scroll-mt-20">Case Study: M31 Luminous Red Nova AT 2025abao</h3>
 
 <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start my-6">
   <div class="not-prose md:col-span-6 flex flex-col gap-2">
